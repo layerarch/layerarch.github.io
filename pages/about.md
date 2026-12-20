@@ -8,11 +8,11 @@ meta_description: "Layer Architecture about page"
 
 Layer Architecture is a Toronto-based architecture studio with experience in residential and commercial new construction, renovation-additions, laneway & garden suites, secondary suites, and interior alterations. 
 
-# How We Work
+## How We Work
 
 Our work is grounded in three core principles: durability, adaptability, and beauty. We design buildings to last. Through thoughtful detailing our designs allow for maintenance, repairs, and replacement of individual parts without compromising the whole. Our spaces are designed to adapt to shifting uses, evolving technologies, and the changing needs of the people who inhabit them. Above all, we aim to create architecture that is aesthetically compelling in quality, style, proportion, and visual expression.
 
-# Who We Are 
+## Who We Are 
 
 <div class="row">
     <div class="col-md-4 text-center">

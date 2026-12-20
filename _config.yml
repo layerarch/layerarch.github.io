@@ -134,9 +134,10 @@ header:
 
 open_graph:
   meta_opengraph_type: "website"
-  meta_twitter_card: "summary"
+  meta_twitter_card: "summary_large_image"
   meta_twitter_site: "@layerarch"
   meta_twitter_creator: "@layerarch"
+  default_image: "/assets/images/logo/logo.png" # fallback og:image when a page sets no image, banner_image or thumbnail
 
 darkmode:
   enable_dark_mode: true

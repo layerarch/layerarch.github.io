@@ -3,12 +3,16 @@
     <a href="{{ include.link | relative_url }}" {% if include.target %} target="{{ include.target }}" {% endif %}>
       <img 
         src="{{ include.src | relative_url }}" 
+        loading="lazy"
+        decoding="async"
         {% if include.alt %} alt="{{ include.alt }}" {% endif %}
       />
     </a>
   {% else %}
     <img 
       src="{{ include.src | relative_url }}" 
+      loading="lazy"
+      decoding="async"
       {% if include.alt %} alt="{{ include.alt }}" {% endif %}
     />
   {% endif %}
