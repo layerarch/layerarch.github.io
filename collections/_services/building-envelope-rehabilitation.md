@@ -1,4 +1,5 @@
 ---
+published: true
 layout: secondary
 title: Building Envelope Rehabilitation
 subtitle: Building Envelope Rehabilitation

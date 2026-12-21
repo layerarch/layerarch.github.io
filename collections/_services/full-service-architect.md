@@ -1,4 +1,5 @@
 ---
+published: true
 layout: secondary
 title: Full-Service Architect
 subtitle: Full-Service Architect

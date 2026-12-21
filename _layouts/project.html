@@ -126,9 +126,18 @@ body_classes: page-project
 
       </div>
       <div class="col-12 col-md-6 mb-4">
-        {% if page.description %}
+        {% comment %}
+          Intro: the "description" field if set, otherwise the first paragraph of the write-up.
+          "Read more" swaps the intro for the full write-up, so the first paragraph never needs copying into the front matter.
+          (Split on the rendered </p> rather than page.excerpt, which misses Windows line endings in local previews.)
+        {% endcomment %}
+        {% assign first_para = content | split: '</p>' | first | append: '</p>' %}
+        {% assign intro = page.description | default: first_para %}
+        {% assign intro_text = intro | strip_html | strip %}
+        {% assign full_text = content | strip_html | strip %}
+        {% if intro_text != "" and full_text.size > intro_text.size %}
         <div class="content" id="project-description" style="margin-bottom: 20px; line-height: 1.56;">
-          {{ page.description }}</div>
+          {{ intro }}</div>
         <details id="project-details">
           <summary class="content" style="padding-top: 0;" onclick="document.getElementById('main-content').style.display='block'; 
                             document.getElementById('project-description').style.display='none';

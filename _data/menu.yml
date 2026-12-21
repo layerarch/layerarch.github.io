@@ -20,14 +20,14 @@ main:
   
 
 footer_primary:
+  - name: "Gwynne Multiplex"
+    url: /projects/26003A/
+  - name: "West End Underpinning & Renovation"
+    url: /projects/25001/
   - name: "Lonsmount Addition"
     url: /projects/23004/
   - name: "Parkdale Renovation"
     url: /projects/20001/
-  - name: "Carbon[Sync]"
-    url: /projects/19009/
-  - name: "Kawartha Lakes Cottage"
-    url: /projects/21005/
 
 footer_secondary:
   - name: About

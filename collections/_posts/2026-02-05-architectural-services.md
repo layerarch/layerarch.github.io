@@ -1,4 +1,5 @@
 ---
+published: true
 layout: post
 title: "Architectural Design Services in Toronto"
 date: 2026-02-05

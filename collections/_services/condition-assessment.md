@@ -1,4 +1,5 @@
 ---
+published: true
 layout: secondary
 title: Building Condition Assessment
 subtitle: Building Condition Assessment

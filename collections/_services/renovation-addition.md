@@ -1,4 +1,5 @@
 ---
+published: true
 layout: secondary
 title: Renovation-Addition
 subtitle: Renovation-Addition

@@ -1,4 +1,5 @@
 ---
+published: true
 layout: post
 title: "Best Wall Assemblies for Insulating a New Home (Cost, R-Value, Thickness)"
 date: 2025-09-13

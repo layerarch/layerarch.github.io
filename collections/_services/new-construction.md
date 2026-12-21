@@ -1,4 +1,5 @@
 ---
+published: true
 layout: secondary
 title: New Construction
 subtitle: New Construction

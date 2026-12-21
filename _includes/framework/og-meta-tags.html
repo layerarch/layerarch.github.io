@@ -11,6 +11,8 @@
   <meta property="og:description" content="{{ page.meta_description | strip_html | strip_newlines | escape }}"/>
 {% elsif page.description %}
   <meta property="og:description" content="{{ page.description | strip_html | strip_newlines | escape }}"/>
+{% elsif page.excerpt %}
+  <meta property="og:description" content="{{ page.excerpt | strip_html | strip_newlines | strip | truncate: 160 | escape }}"/>
 {% endif %}
 
 {% assign og_image = page.meta_image | default: page.image | default: page.banner_image | default: page.thumbnail | default: site.open_graph.default_image %}

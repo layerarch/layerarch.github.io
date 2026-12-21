@@ -1,4 +1,5 @@
 ---
+published: true
 layout: secondary
 title: Feasibility Studies
 subtitle: Feasibility Studies

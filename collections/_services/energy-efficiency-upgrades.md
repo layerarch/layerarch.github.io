@@ -1,4 +1,5 @@
 ---
+published: true
 layout: secondary
 title: Energy Efficiency Upgrades
 subtitle: Energy Efficiency Upgrades

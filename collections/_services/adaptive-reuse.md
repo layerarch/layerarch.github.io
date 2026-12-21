@@ -1,4 +1,5 @@
 ---
+published: true
 layout: secondary
 title: Adaptive Re-use
 subtitle: Adaptive Re-use

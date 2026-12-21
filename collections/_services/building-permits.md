@@ -1,4 +1,5 @@
 ---
+published: true
 layout: secondary
 title: Building Permits
 subtitle: Building Permits

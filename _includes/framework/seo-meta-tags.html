@@ -4,6 +4,8 @@
   <meta name="description" content="{{ page.meta_description | strip_html | strip_newlines | escape }}"/>
 {% elsif page.description %}
   <meta name="description" content="{{ page.description | strip_html | strip_newlines | escape }}"/>
+{% elsif page.excerpt %}
+  <meta name="description" content="{{ page.excerpt | strip_html | strip_newlines | strip | truncate: 160 | escape }}"/>
 {% endif %}
 
 {% if page.noindex %}

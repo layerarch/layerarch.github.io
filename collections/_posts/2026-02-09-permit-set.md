@@ -1,4 +1,5 @@
 ---
+published: true
 layout: post
 title: "Permit Drawings Vs. Construction Documents"
 date: 2026-02-09
@@ -16,6 +17,10 @@ image: "/assets/images/gen/blog/construction-documents/plan-of-building-architec
 When planning a construction project, one of the first decisions you'll face is the level of detail your architectural drawings will provide. On one end, there’s the simple *“permit set”*—enough to obtain municipal approval. On the other end, there’s the fully coordinated set of **Construction Documents** that includes all the details necessary for a smooth construction process and to bring your design vision to life.
 
 Understanding the differences can help you balance cost, time, and quality.
+
+## Can You Build With Just a Permit Set?
+
+Clients often ask us whether they can build with just the permit set. The answer is yes, you absolutely can build with the bare minimum permit set. The thing to keep in mind is that the City doesn't need to see the finishes in your bathroom, the paint colour you prefer, or the profile of your baseboards and crown moulding. Building officials typically only review items related to health, life safety, and fire protection, so everything else is left for you and your contractor to decide, often on the fly during construction.
 
 ## "Permit Set" of Drawings
 
@@ -92,4 +97,4 @@ Hiring an architect to provide fully coordinated and complete Construction Docum
 
 Working with an architect to produce a full set of drawings is the best way to **avoid surprises, reduce delays, and ensure the final build reflects your vision**.
 
-*Updated: 2026-04-13*
+*Updated: 2026-12-21*
