@@ -5,6 +5,8 @@ date: 2026-02-09
 authors: ["Michael MacNeill"]
 categories: ["Services", "Technical"]
 description: "A guide comparing a basic \"permit set\" of drawings with Construction Documents made as part of a complete scope of architectural services, and why it matters for your project."
+meta_title: "Permit Drawings vs. Construction Documents"
+meta_description: "Permit drawings vs. construction documents: what a basic permit set includes, what full construction documents add, and why it matters for your project."
 thumbnail: "/assets/images/gen/blog/construction-documents/plan-of-building-architectural-project-background-P2CGCM8-thumbnail.jpg"
 image: "/assets/images/gen/blog/construction-documents/plan-of-building-architectural-project-background-P2CGCM8.jpg"
 ---

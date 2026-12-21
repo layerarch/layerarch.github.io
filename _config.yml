@@ -10,7 +10,6 @@ description: "Layer Architecture is a Tronto-based full-service architecture and
 
 # Plugins
 plugins:
-  - jekyll-environment-variables
   - jekyll-paginate
   - jekyll-sitemap
 
@@ -76,6 +75,7 @@ exclude:
 # --------------------
 # title: "Jekyll Curate"
 title: "Layer Architecture Inc."
+theme: null # stop GitHub Pages injecting the default Primer theme (unused /assets/css/style.css)
 category_dir: category
 
 colors:

@@ -1,5 +1,6 @@
 ---
 title: "Terms and Conditions"
+meta_description: "Terms and conditions for using the Layer Architecture website."
 date: 2021-24-01
 layout: basic
 permalink: "/terms-and-conditions/"

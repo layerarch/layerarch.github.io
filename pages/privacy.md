@@ -1,5 +1,6 @@
 ---
 title: "Privacy Policy"
+meta_description: "Layer Architecture's privacy policy: what this website collects, how cookies are used and how contact form information is handled."
 date: 2021-24-01
 layout: basic
 permalink: "/privacy-policy/"

@@ -5,6 +5,7 @@ date: 2025-09-13
 authors: ["Michael MacNeill"]
 categories: ["Technical", "Residential"]
 description: "A comparison of different insulation methods to optimize insulation value, material, cost, and size, for your new home or renovation project."
+meta_title: "Best Wall Assemblies for Insulating a New Home"
 thumbnail: "/assets/images/gen/blog/2024-11-27/erik-mclean-aCshJn3y93s-unsplash-thumbnail.jpg"
 image: "/assets/images/gen/blog/2024-11-27/2024-11-28-banner.jpg"
 ---
@@ -52,49 +53,49 @@ Which wall is best really depends on your needs. Are you trying to spend the lea
 
 ### Highest R-Value 
 
-{% include framework/shortcodes/figure.html src="/assets/images/gen/blog/2024-11-27/cards/WALL-CARDS_Data Set 27-01.png" link="/assets/images/gen/blog/2024-11-27/cards/WALL-CARDS_Data Set 27-01.png" target="\_blank" %}
+{% include framework/shortcodes/figure.html src="/assets/images/gen/blog/2024-11-27/cards/WALL-CARDS_Data Set 27-01.png" alt="Wall type W27: 2x4 double stud wall at 24 in. o.c. with blown cellulose and 6 in. polyiso. 20.5 in. thick, R-87.85, $155.23 per linear foot" link="/assets/images/gen/blog/2024-11-27/cards/WALL-CARDS_Data Set 27-01.png" target="\_blank" %}
 
 Coming in at R-87.85, the W27 provided the most thermal resistance of the walls tested. It also happened to be the thickest at over 20” thick. One way to turn this into an advantage is to use the window openings for banquette seating. 
 
 ### Highest R-Value per Dollar
 
-{% include framework/shortcodes/figure.html src="/assets/images/gen/blog/2024-11-27/cards/WALL-CARDS_Data Set 21-01.png" link="/assets/images/gen/blog/2024-11-27/cards/WALL-CARDS_Data Set 21-01.png" target="\_blank" %}
+{% include framework/shortcodes/figure.html src="/assets/images/gen/blog/2024-11-27/cards/WALL-CARDS_Data Set 21-01.png" alt="Wall type W21: 2x4 double stud wall at 24 in. o.c. with blown cellulose. 14.5 in. thick, R-44.84, $80.25 per linear foot, $1.79 per R-value" link="/assets/images/gen/blog/2024-11-27/cards/WALL-CARDS_Data Set 21-01.png" target="\_blank" %}
 
 In terms of bang for your buck, all of the double stud walls hit the mark, each coming in at under $2 per unit of thermal resistance (R-value). The W21 is the best option for those who care about the environment, but are building on a budget.
 
 ### Highest R-Value per Inch
 
-{% include framework/shortcodes/figure.html src="/assets/images/gen/blog/2024-11-27/cards/WALL-CARDS_Data Set 20-01.png" link="/assets/images/gen/blog/2024-11-27/cards/WALL-CARDS_Data Set 20-01.png" target="\_blank" %}
+{% include framework/shortcodes/figure.html src="/assets/images/gen/blog/2024-11-27/cards/WALL-CARDS_Data Set 20-01.png" alt="Wall type W20: 2x6 stud wall at 24 in. o.c. with spray foam and 6 in. polyiso. 14 in. thick, R-73.98, R-5.28 per inch" link="/assets/images/gen/blog/2024-11-27/cards/WALL-CARDS_Data Set 20-01.png" target="\_blank" %}
 
 At R-5.28 per inch, the W20 was the most efficient wall assembly in terms of maximizing the potential of every inch given over to wall area. 
 
 ### Least Expensive
 
-{% include framework/shortcodes/figure.html src="/assets/images/gen/blog/2024-11-27/cards/WALL-CARDS_Data Set 3-01.png" link="/assets/images/gen/blog/2024-11-27/cards/WALL-CARDS_Data Set 3-01.png" target="\_blank" %}
+{% include framework/shortcodes/figure.html src="/assets/images/gen/blog/2024-11-27/cards/WALL-CARDS_Data Set 3-01.png" alt="Wall type W3: 2x6 stud wall at 24 in. o.c. with batt insulation. 8 in. thick, R-20.44, $70.50 per linear foot" link="/assets/images/gen/blog/2024-11-27/cards/WALL-CARDS_Data Set 3-01.png" target="\_blank" %}
 
 At $70.50 per linear foot of wall, the W3 is the cheapest wall assembly of all the ones tested which still meet the minimal standards for thermal comfort and energy performance set out in the building code. 
 
 ### Thinnest
 
-{% include framework/shortcodes/figure.html src="/assets/images/gen/blog/2024-11-27/cards/WALL-CARDS_Data Set 52-01.png" link="/assets/images/gen/blog/2024-11-27/cards/WALL-CARDS_Data Set 52-01.png" target="\_blank" %}
+{% include framework/shortcodes/figure.html src="/assets/images/gen/blog/2024-11-27/cards/WALL-CARDS_Data Set 52-01.png" alt="Wall type W52: 4 in. cross-laminated timber with 2 in. polyiso. 7.5 in. thick, R-21.15, $146.17 per linear foot" link="/assets/images/gen/blog/2024-11-27/cards/WALL-CARDS_Data Set 52-01.png" target="\_blank" %}
 
 When you cannot afford to give up interior square footage to thicken your walls with added insulation, the W52 was the least thick option tested. It should be noted that this wall was only a 1/2” thinner than the W3 and costs twice as much. So unless you are using CLT for some other purpose (it looks really cool?) most cases would benefit more from just using the W3. 
 
 ### Highest R-Value Under 12” Thick
 
-{% include framework/shortcodes/figure.html src="/assets/images/gen/blog/2024-11-27/cards/WALL-CARDS_Data Set 16-01.png" link="/assets/images/gen/blog/2024-11-27/cards/WALL-CARDS_Data Set 16-01.png" target="\_blank" %}
+{% include framework/shortcodes/figure.html src="/assets/images/gen/blog/2024-11-27/cards/WALL-CARDS_Data Set 16-01.png" alt="Wall type W16: 2x6 stud wall at 24 in. o.c. with spray foam and 4 in. polyiso. 12 in. thick, R-59.53, $166.07 per linear foot" link="/assets/images/gen/blog/2024-11-27/cards/WALL-CARDS_Data Set 16-01.png" target="\_blank" %}
 
 Spray foam insulation and foil-faced polyisocyanurate insulation cost a premium because they are so efficient in terms of the thermal resistance they provide per inch. Utilizing both of these is the W16 and not surprisingly provides the highest R-value (almost R-60) in a wall just 12” thick. 
 
 ### Highest R-Value per Dollar Under 12” Thick
 
-{% include framework/shortcodes/figure.html src="/assets/images/gen/blog/2024-11-27/cards/WALL-CARDS_Data Set 14-01.png" link="/assets/images/gen/blog/2024-11-27/cards/WALL-CARDS_Data Set 14-01.png" target="\_blank" %}
+{% include framework/shortcodes/figure.html src="/assets/images/gen/blog/2024-11-27/cards/WALL-CARDS_Data Set 14-01.png" alt="Wall type W14: 2x6 stud wall at 24 in. o.c. with batt insulation and 4 in. polyiso. 12 in. thick, R-49.05, $2.46 per R-value" link="/assets/images/gen/blog/2024-11-27/cards/WALL-CARDS_Data Set 14-01.png" target="\_blank" %}
 
 Using more conventional materials the W14 offers the highest R-value per dollar spent in a wall assembly under 12” thick. This wall type is useful for when you have limited space to give up for added insulation but cant afford premium insulation materials.
 
 ### Highest R-Value Under 9” Thick
 
-{% include framework/shortcodes/figure.html src="/assets/images/gen/blog/2024-11-27/cards/WALL-CARDS_Data Set 4-01.png" link="/assets/images/gen/blog/2024-11-27/cards/WALL-CARDS_Data Set 4-01.png" target="\_blank" %}
+{% include framework/shortcodes/figure.html src="/assets/images/gen/blog/2024-11-27/cards/WALL-CARDS_Data Set 4-01.png" alt="Wall type W4: 2x6 stud wall at 24 in. o.c. with spray foam. 8 in. thick, R-30.52, $116.08 per linear foot" link="/assets/images/gen/blog/2024-11-27/cards/WALL-CARDS_Data Set 4-01.png" target="\_blank" %}
 
 The 2X6 wall with nothing but spray foam insulation was the highest R-value at R-30 in a wall assembly totaling only 9” thick. 
 
@@ -102,7 +103,7 @@ The 2X6 wall with nothing but spray foam insulation was the highest R-value at R
 
 ### Highest R-Value per Dollar Under 9” Thick
 
-{% include framework/shortcodes/figure.html src="/assets/images/gen/blog/2024-11-27/cards/WALL-CARDS_Data Set 42-01.png" link="/assets/images/gen/blog/2024-11-27/cards/WALL-CARDS_Data Set 42-01.png" target="\_blank" %}
+{% include framework/shortcodes/figure.html src="/assets/images/gen/blog/2024-11-27/cards/WALL-CARDS_Data Set 42-01.png" alt="Wall type W42: 6 in. structural insulated panel (SIP). 8.5 in. thick, R-28.37, $3.27 per R-value" link="/assets/images/gen/blog/2024-11-27/cards/WALL-CARDS_Data Set 42-01.png" target="\_blank" %}
 
 SIPs are probably the most efficient in terms of size, seeing as the insulation works in tandem with the exterior sheathing to act as the structural layer as well, making for an incredibly compact wall assembly. The W42 is the best option for when you are building on a budget and are very limited in space.  
 

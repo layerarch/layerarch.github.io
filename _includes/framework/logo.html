@@ -3,7 +3,7 @@
     {% if site.logo.show_logo_image_on_desktop %}
       <div class="logo-image">
         <a href="{{ site.baseurl }}/">
-          <img height="{{ site.logo.logo_image_desktop_height }}" width="{{ site.logo.logo_image_desktop_width }}" alt="{{ site.title }} Logo" src="{{ site.logo.logo_image | relative_url }}"/>
+          <img height="{{ site.logo.logo_image_desktop_height | remove: 'px' }}" width="{{ site.logo.logo_image_desktop_width | remove: 'px' }}" alt="{{ site.title }} Logo" src="{{ site.logo.logo_image | relative_url }}"/>
         </a>
       </div>
     {% endif %}
@@ -19,7 +19,7 @@
     {% if site.logo.show_logo_image_on_desktop %}
       <div class="logo-image">
         <a href="{{ site.baseurl }}/">
-          <img height="{{ site.logo.logo_image_desktop_height }}" width="{{ site.logo.logo_image_desktop_width }}" alt="{{ site.title }} Logo" src="{{ site.logo.logo_image_invert | relative_url }}"/>
+          <img height="{{ site.logo.logo_image_desktop_height | remove: 'px' }}" width="{{ site.logo.logo_image_desktop_width | remove: 'px' }}" alt="{{ site.title }} Logo" src="{{ site.logo.logo_image_invert | relative_url }}"/>
         </a>
       </div>
     {% endif %}
@@ -35,7 +35,7 @@
     {% if site.logo.show_logo_image_on_mobile %}
       <div class="logo-image">
         <a href="{{ site.baseurl }}/">
-          <img height="{{ site.logo.logo_image_mobile_height }}" width="{{ site.logo.logo_image_mobile_width }}" alt="{{ site.title }} Logo" src="{{ site.logo.logo_image_mobile | relative_url }}"/>
+          <img height="{{ site.logo.logo_image_mobile_height | remove: 'px' }}" width="{{ site.logo.logo_image_mobile_width | remove: 'px' }}" alt="{{ site.title }} Logo" src="{{ site.logo.logo_image_mobile | relative_url }}"/>
         </a>
       </div>
     {% endif %}
@@ -52,7 +52,7 @@
     {% if site.logo.show_logo_image_on_mobile %}
       <div class="logo-image">
         <a href="{{ site.baseurl }}/">
-          <img height="{{ site.logo.logo_image_mobile_height }}" width="{{ site.logo.logo_image_mobile_width }}" alt="{{ site.title }} Logo" src="{{ site.logo.logo_image_invert_mobile | relative_url }}"/>
+          <img height="{{ site.logo.logo_image_mobile_height | remove: 'px' }}" width="{{ site.logo.logo_image_mobile_width | remove: 'px' }}" alt="{{ site.title }} Logo" src="{{ site.logo.logo_image_invert_mobile | relative_url }}"/>
         </a>
       </div>
     {% endif %}

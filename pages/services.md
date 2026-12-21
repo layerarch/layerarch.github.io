@@ -1,6 +1,8 @@
 ---
 layout: services
 title: Services
+meta_description: "Architectural services from Layer Architecture in Toronto: full-service design, renovations and additions, new construction, permits and assessments."
+meta_title: "Architectural Services | Layer Architecture Inc."
 permalink: "/services/"
 
 services:

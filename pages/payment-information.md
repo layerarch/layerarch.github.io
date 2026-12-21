@@ -1,8 +1,10 @@
 ---
 layout: secondary
 title: Payment Information
+sitemap: false
+noindex: true
 permalink: "/payment-information/"
-meta_description: "Layer Architecture Payment Information"
+meta_description: "How to pay Layer Architecture Inc. invoices."
 # image: "/assets/images/gen/content/content-5.webp"
 ---
 

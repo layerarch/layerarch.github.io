@@ -55,7 +55,7 @@ body_classes: page-project
         <div class="gallery gallery-single-column">
           {% for item in page.gallery limit: limit %}
             <div class="gallery-item">
-              <div class="gallery-image"><img src="{{ item.image | relative_url }}"/></div>
+              <div class="gallery-image"><img src="{{ item.image | relative_url }}" alt="{{ item.alt | default: item.caption | strip_html }}" loading="lazy" decoding="async"/></div>
               <div class="gallery-caption">{{ item.caption }}</div>
             </div>
           {% endfor %}

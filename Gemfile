@@ -1,7 +1,7 @@
 source "https://rubygems.org"
 
-gem 'jekyll-environment-variables'
-gem 'jekyll-paginate'
-gem "webrick", "~> 1.7"
-gem "jekyll", "~> 4.3"
-gem 'jekyll-sitemap'
+# Match the GitHub Pages build (Jekyll 3.10 + the github-pages plugin allow-list)
+# so local and Netlify preview builds behave like production.
+gem "github-pages", "~> 232", group: :jekyll_plugins
+gem "webrick", "~> 1.8"
+gem "faraday-retry"
