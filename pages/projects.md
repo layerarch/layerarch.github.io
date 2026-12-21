@@ -1,6 +1,8 @@
 ---
 layout: projects
 title: Projects
+meta_description: "Residential and commercial architecture projects by Layer Architecture: additions, renovations, new homes, interiors, studies and competition entries."
+meta_title: "Architecture Projects | Layer Architecture Inc."
 permalink: "/projects/"
 
 projects:

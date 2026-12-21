@@ -29,10 +29,23 @@
     <script type="application/ld+json">
     {
       "@context": "https://schema.org",
-      "@type": "Organization",
+      "@type": "ProfessionalService",
+      "@id": "{{ site.url }}/#organization",
       "name": "Layer Architecture Inc.",
-      "url": "https://layerarch.ca",
-      "logo": "https://layerarch.ca/assets/images/logo/logo.png"
+      "url": "{{ site.url }}",
+      "logo": "{{ site.logo.logo_image | absolute_url }}",
+      "image": "{{ site.logo.logo_image | absolute_url }}",
+      "telephone": "{{ site.data.contact.phone }}",
+      "email": "{{ site.data.contact.email }}",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Toronto",
+        "addressRegion": "ON",
+        "postalCode": "{{ site.data.contact.address | split: 'ON' | last | strip }}",
+        "addressCountry": "CA"
+      },
+      "areaServed": "Toronto, ON",
+      "sameAs": [{% assign profiles = site.data.social | where_exp: "s", "s.url contains 'http'" %}{% for s in profiles %}"{{ s.url }}"{% unless forloop.last %}, {% endunless %}{% endfor %}]
     }
     </script>
 

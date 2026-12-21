@@ -2,7 +2,7 @@
 layout: about
 title: About
 permalink: "/about/"
-meta_description: "Layer Architecture about page"
+meta_description: "About Layer Architecture, a Toronto studio led by Michael MacNeill, OAA, designing durable, adaptable and beautiful residential and commercial buildings."
 # image: "/assets/images/gen/content/content-5.webp"
 ---
 

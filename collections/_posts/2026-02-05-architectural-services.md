@@ -5,6 +5,8 @@ date: 2026-02-05
 authors: ["Michael MacNeill"]
 categories: ["Services"]
 description: "Architectural design services in Toronto for residential additions, laneway suites, multiplex housing, and building permit approvals. Learn when you need an architect and how the design process works."
+meta_description: "Architectural design services in Toronto for additions, laneway suites, multiplexes and building permits. When you need an architect, and how it works."
+meta_title: "Toronto Architectural Design Services | Layer Architecture"
 thumbnail: "/assets/images/gen/blog/architectural-services/sven-mieke-fteR0e2BzKo-unsplash-thumbnail.jpg"
 image: "/assets/images/gen/blog/architectural-services/sven-mieke-fteR0e2BzKo-unsplash.jpg"
 ---
