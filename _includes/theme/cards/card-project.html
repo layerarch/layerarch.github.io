@@ -33,7 +33,7 @@
     {% if program or type %}
       <div class="card-program">
         {% if program and type %}
-          {{ program | join: '/' }}&nbsp;&nbsp;|&nbsp;&nbsp;{{ type }}
+          {{ program | join: ', ' }}&nbsp;&nbsp;|&nbsp;&nbsp;{{ type }}
         {% elsif program %}
           {{ program }}
         {% elsif type %}
