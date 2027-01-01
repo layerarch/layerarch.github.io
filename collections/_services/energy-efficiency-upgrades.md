@@ -6,15 +6,17 @@ subtitle: Energy Efficiency Upgrades
 description: Efficient solutions to improve building performance, reduce energy consumption, and lower operational costs.
 permalink: /services/energy-efficiency-upgrades/
 icon: fas fa-bolt
-weight: 8
+weight: 24
+group: specialty
 ---
 
 ## Efficient solutions to improve building performance, reduce energy consumption, and lower operational costs.
 
-Reducing energy consumption is key to lowering operating costs and improving environmental sustainability. At Layer Architecture, we help you optimize building performance through tailored upgrades that enhance energy efficiency while minimizing environmental impact. Our comprehensive services include energy audits to identify opportunities for improvement, retrofitting existing systems, and implementing modern, efficient solutions that align with your goals. 
+Reducing energy consumption is key to lowering operating costs and improving environmental sustainability. At Layer Architecture, we help you optimize building performance through tailored upgrades that enhance energy efficiency while minimizing environmental impact. This is an optional addition to a project, for clients who want to go further than the building code requires.
 
 ## Key Offerings:
-- Energy Audits: Identifying inefficiencies and opportunities for improvement.
+- Energy Modelling: Using HOT2000 to compare how design options affect energy use.
+- Wall Assembly Analysis: Using THERM to model the thermal performance of walls and details.
 - Insulation Upgrades: Improving thermal resistance to reduce heating and cooling demands.
 - System Optimization: Upgrading HVAC, lighting, and renewable energy systems.
 - Window and Door Replacements: Installing high-performance solutions for better insulation.

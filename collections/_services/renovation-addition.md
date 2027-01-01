@@ -1,26 +1,33 @@
 ---
 published: true
-layout: secondary
-title: Renovation-Addition
-subtitle: Renovation-Addition
-description: Transformative solutions to expand or remodel your existing space, seamlessly blending functionality and style.
+layout: service
+group: type
+title: Additions & Renovations
+description: Rear, side and second-storey additions, and interior renovations that make better use of the house you have.
+meta_title: "Home Additions & Renovations Toronto | Layer Architecture"
+meta_description: "Toronto architect for rear, side and second-storey additions and interior renovations, from measured drawings and zoning review to permits and construction."
 permalink: /services/renovation-addition/
 icon: fas fa-hotel
-weight: 5
+thumbnail: "/assets/images/gen/projects/24009/24009-1-thumbnail.webp"
+weight: 1
+projects: ["24009", "23004", "21002", "21014", "20001"]
+guide:
+  text: "Homeowners' guide to residential additions in Toronto"
+  url: "/blog/2026-02-07-residential-additions/"
 ---
 
-## Transformative solutions to expand or remodel your existing space, seamlessly blending functionality and style.
+An addition or renovation has to work with the house that is already there. We start by measuring and documenting the existing building, then review the zoning to find out what can be built before design work goes too far.
 
-Our renovation and addition services help transform existing structures to meet your evolving needs. We ensure that new additions blend seamlessly with the original building while enhancing functionality and aesthetics.
+## What we can help with
 
-## Key Offerings:
-- Building Survey: Detailed assessment and documentation of the existing building.
-- Existing Plans: Creation or refinement of accurate drawings for the current layout.
-- Space Planning: Optimizing layouts to maximize usability.
-- Structural Modifications: Updating or expanding foundations, walls, and other elements.
-- Design Integration: Ensuring new additions complement the original design.
-- Permit Acquisition: Managing approvals for renovations and expansions.
-- Sustainability Upgrades: Introducing energy-efficient solutions during the renovation process.
+- Rear, side, second-storey and combined additions
+- Interior renovations and layout changes
+- Porch enclosures and other small additions
+- Measured drawings of the existing house
+- Zoning review, minor variance applications and building permits
 
-## Detailed Scope of Work:
-Every renovation and addition project is unique, and our process begins with understanding your vision and the potential of your space. We collaborate with you to develop designs that maximize the functionality and appeal of your property. Our services include everything from concept development and structural analysis to securing permits and overseeing construction, ensuring a stress-free experience from start to finish.
+## What shapes the project
+
+- **Zoning:** setbacks, building height and lot coverage set the limits on size and placement. Designing within them can avoid a minor variance application.
+- **The existing structure:** the foundation, walls and framing affect what can be added and where.
+- **Living through construction:** work can sometimes be phased to suit your budget, as it was for the Glen Morris Addition.

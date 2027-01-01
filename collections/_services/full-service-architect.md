@@ -6,7 +6,8 @@ subtitle: Full-Service Architect
 description: Comprehensive architectural services, from concept design to construction administration, custom tailored to your project's needs.
 permalink: /services/full-service-architect/
 icon: fas fa-compass-drafting
-weight: 1
+weight: 13
+group: level
 ---
 
 ## Comprehensive architectural services, from concept design to construction administration, custom tailored to your project's needs.

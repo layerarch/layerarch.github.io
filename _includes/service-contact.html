@@ -1,0 +1,13 @@
+{% comment %} Closing contact band. The wording lives in pages/services.md so every service page shares it. {% endcomment %}
+{% assign services_page = site.pages | where: 'url', '/services/' | first %}
+{% assign contact = services_page.contact %}
+<div class="section section-base-bg-2 service-band">
+  <div class="container">
+    <div class="service-contact">
+      <h2>{{ contact.heading }}</h2>
+      <p>{{ contact.text }}</p>
+      {% include framework/button.html text=contact.button_text url=contact.button_url %}
+      <a class="service-link" href="{{ contact.link_url | relative_url }}">{{ contact.link_text }}</a>
+    </div>
+  </div>
+</div>

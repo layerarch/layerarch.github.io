@@ -6,7 +6,8 @@ subtitle: Building Envelope Rehabilitation
 description: Expert repair and enhancement plans for building exteriors to protect against weather, improve efficiency, and restore aesthetics.
 permalink: /services/building-envelope-rehabilitation/
 icon: fas fa-house-chimney-crack
-weight: 7
+weight: 22
+group: specialty
 ---
 
 ## Expert repair and enhancement plans for building exteriors to protect against weather, improve efficiency, and restore aesthetics.

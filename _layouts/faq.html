@@ -12,8 +12,53 @@ body_classes: page-faq
           %}
         <br>
 
-        <div class="accordion" id="accordionFAQ">
-          
+        <h2 class="faq-category">Getting started</h2>
+        <div class="accordion">
+          <div class="accordion-item">
+            <h3 class="accordion-header">
+              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseTen" aria-expanded="false" aria-controls="collapseTen">
+                <span class="faq-question-text">When should I hire an architect?</span>
+                <div class="plus-icon" aria-hidden="true"><i class="fa-solid fa-plus"></i></div>
+              </button>
+            </h3>
+            <div id="collapseTen" class="accordion-collapse collapse">
+              <div class="accordion-body">
+                <p>It is best to hire an architect as soon as you are ready to begin designing your construction project. The earlier the better. Architects can provide rough cost estimates and preliminary design ideas at the start of the process.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="accordion-item">
+            <h3 class="accordion-header">
+              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseEleven" aria-expanded="false" aria-controls="collapseEleven">
+                <span class="faq-question-text">Do I need an architect for a renovation or addition?</span>
+                <div class="plus-icon" aria-hidden="true"><i class="fa-solid fa-plus"></i></div>
+              </button>
+            </h3>
+            <div id="collapseEleven" class="accordion-collapse collapse">
+              <div class="accordion-body">
+                <p>For renovations or additions that affect structure, layout, or building systems, an architect is highly recommended and often required for permitting. An architect helps ensure the design complies with zoning and building codes, coordinates engineering requirements, and resolves design challenges before construction begins. Even for smaller projects, involving an architect early can help avoid costly mistakes and improve the overall quality and functionality of the finished space.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="accordion-item">
+            <h3 class="accordion-header">
+              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseEight" aria-expanded="false" aria-controls="collapseEight">
+                <span class="faq-question-text">What are the initial steps to get started?</span>
+                <div class="plus-icon" aria-hidden="true"><i class="fa-solid fa-plus"></i></div>
+              </button>
+            </h3>
+            <div id="collapseEight" class="accordion-collapse collapse">
+              <div class="accordion-body">
+                <p>Use our contact form on the <a href="{{ '/contact/' | relative_url }}">Contact Page</a>, email us directly at <a href="mailto:contact@layerarch.ca">contact@layerarch.ca</a>, or call (416) 528-1877. Please include a brief project description, site/address, budget range, and preferred timeline. For large or complex projects, we may schedule a follow-up meeting to explore the project in more detail. Afterward, we prepare a written proposal outlining services, costs, and next steps. If you accept the proposal, we prepare a contract. Once the contract and retainer are received, your project is placed on our design schedule.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <h2 class="faq-category">Fees and budget</h2>
+        <div class="accordion">
           <div class="accordion-item">
             <h3 class="accordion-header">
               <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseOne" aria-expanded="false" aria-controls="collapseOne">
@@ -36,6 +81,37 @@ body_classes: page-faq
             </div>
           </div>
 
+          <div class="accordion-item">
+            <h3 class="accordion-header">
+              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseFive" aria-expanded="false" aria-controls="collapseFive">
+                <span class="faq-question-text">Will I be charged for revisions during the design process?</span>
+                <div class="plus-icon" aria-hidden="true"><i class="fa-solid fa-plus"></i></div>
+              </button>
+            </h3>
+            <div id="collapseFive" class="accordion-collapse collapse">
+              <div class="accordion-body">
+                <p>Revisions are typically included during the early design phases. Once technical drawings are underway, minor revisions are generally acceptable, but major or multiple revisions beyond the agreed-upon scope may result in additional fees. We will always communicate any potential costs before proceeding with significant changes.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="accordion-item">
+            <h3 class="accordion-header">
+              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseSix" aria-expanded="false" aria-controls="collapseSix">
+                <span class="faq-question-text">How do we make sure our project stays on budget?</span>
+                <div class="plus-icon" aria-hidden="true"><i class="fa-solid fa-plus"></i></div>
+              </button>
+            </h3>
+            <div id="collapseSix" class="accordion-collapse collapse">
+              <div class="accordion-body">
+                <p>Budget control starts with thorough design and planning. Costs are discussed at the beginning of the project and revisited at every design meeting. Architects often use cost-per-square-foot estimates early on and update clients as design decisions affect the budget. Investing time in the design phases helps reduce surprises during construction.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <h2 class="faq-category">Services and timeline</h2>
+        <div class="accordion">
           <div class="accordion-item">
             <h3 class="accordion-header">
               <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseTwo" aria-expanded="false" aria-controls="collapseTwo">
@@ -77,129 +153,6 @@ body_classes: page-faq
 
           <div class="accordion-item">
             <h3 class="accordion-header">
-              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseFour" aria-expanded="false" aria-controls="collapseFour">
-                <span class="faq-question-text">Will we need any other professionals for our project?</span>
-                <div class="plus-icon" aria-hidden="true"><i class="fa-solid fa-plus"></i></div>
-              </button>
-            </h3>
-            <div id="collapseFour" class="accordion-collapse collapse">
-              <div class="accordion-body">
-                <p>Yes. Most projects will require collaboration with additional consultants:</p>
-                <ul>
-                  <li>-<strong>Licensed Land Surveyor:</strong> To provide accurate site measurements, topography, and property boundaries.</li>
-                  <li>-<strong>Structural Engineer:</strong> To ensure the building's stability and integrity.</li>
-                  <li>-<strong>MEP/Specialist Engineers:</strong> Civil, mechanical, electrical, or acoustical experts as needed.</li>
-                </ul>
-                <p></p>
-                <p>We can assist with assembling the right team and coordinating them throughout the project. These consultants will either be billed directly to the owner or handled as a reimbursable expense.</p>
-              </div>
-            </div>
-          </div>
-
-          <div class="accordion-item">
-            <h3 class="accordion-header">
-              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseFive" aria-expanded="false" aria-controls="collapseFive">
-                <span class="faq-question-text">Will I be charged for revisions during the design process?</span>
-                <div class="plus-icon" aria-hidden="true"><i class="fa-solid fa-plus"></i></div>
-              </button>
-            </h3>
-            <div id="collapseFive" class="accordion-collapse collapse">
-              <div class="accordion-body">
-                <p>Revisions are typically included during the early design phases. Once technical drawings are underway, minor revisions are generally acceptable, but major or multiple revisions beyond the agreed-upon scope may result in additional fees. We will always communicate any potential costs before proceeding with significant changes.</p>
-              </div>
-            </div>
-          </div>
-
-        <div class="accordion-item">
-          <h3 class="accordion-header">
-            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseSix" aria-expanded="false" aria-controls="collapseSix">
-              <span class="faq-question-text">How do we make sure our project stays on budget?</span>
-              <div class="plus-icon" aria-hidden="true"><i class="fa-solid fa-plus"></i></div>
-            </button>
-          </h3>
-          <div id="collapseSix" class="accordion-collapse collapse">
-            <div class="accordion-body">
-              <p>Budget control starts with thorough design and planning. Costs are discussed at the beginning of the project and revisited at every design meeting. Architects often use cost-per-square-foot estimates early on and update clients as design decisions affect the budget. Investing time in the design phases helps reduce surprises during construction.</p>
-            </div>
-          </div>
-        </div>
-        
-        <div class="accordion-item">
-          <h3 class="accordion-header">
-            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseSeven" aria-expanded="false" aria-controls="collapseSeven">
-              <span class="faq-question-text">Do you have contractors you work with, or can we use our own?</span>
-              <div class="plus-icon" aria-hidden="true"><i class="fa-solid fa-plus"></i></div>
-            </button>
-          </h3>
-          <div id="collapseSeven" class="accordion-collapse collapse">
-            <div class="accordion-body">
-              <p>We can suggest contractors we have worked with previously, but clients are also welcome to bring their own contractors. If a project is in a new location, we can help source recommendations through professional networks. The most important factors in choosing a contractor are trust, experience, and clear communication.</p>
-            </div> 
-          </div>
-        </div>
-
-        <div class="accordion-item">
-          <h3 class="accordion-header">
-            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseEight" aria-expanded="false" aria-controls="collapseEight">
-              <span class="faq-question-text">What are the initial steps to get started?</span>
-              <div class="plus-icon" aria-hidden="true"><i class="fa-solid fa-plus"></i></div>
-            </button>
-          </h3>
-          <div id="collapseEight" class="accordion-collapse collapse">
-            <div class="accordion-body">
-              <p>Use our contact form on the <a href="{{ '/contact/' | relative_url }}">Contact Page</a> or email us directly. Please include a brief project description, site/address, budget range, and preferred timeline. For large or complex projects, we may schedule a follow-up meeting to explore the project in more detail. Afterward, we prepare a written proposal outlining services, costs, and next steps. If you accept the proposal, we prepare a contract. Once the contract and retainer are received, your project is placed on our design schedule.</p>
-            </div>
-          </div>
-        </div>
-
-        <div class="accordion-item">
-          <h3 class="accordion-header">
-            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseNine" aria-expanded="false" aria-controls="collapseNine">
-              <span class="faq-question-text">How can I reach out for an initial consultation?</span>
-              <div class="plus-icon" aria-hidden="true"><i class="fa-solid fa-plus"></i></div>
-            </button>
-          </h3>
-          <div id="collapseNine" class="accordion-collapse collapse">
-            <div class="accordion-body">
-              <p>You can schedule a consultation:</p>
-              <ul>
-                <li>-By phone: (416) 528-1877.</li>
-                <li>-By emailing us directly at <a href="mailto:contact@layerarch.com">contact@layerarch.com</a></li>
-                <li>-By submitting the online form on our <a href="{{ '/contact/' | relative_url }}">Contact Page</a>.</li>
-              </ul>
-            </div>
-          </div>
-
-          <div class="accordion-item">
-            <h3 class="accordion-header">
-              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseTen" aria-expanded="false" aria-controls="collapseTen">
-                <span class="faq-question-text">When should I hire an architect?</span>
-                <div class="plus-icon" aria-hidden="true"><i class="fa-solid fa-plus"></i></div>
-              </button>
-            </h3>
-            <div id="collapseTen" class="accordion-collapse collapse">
-              <div class="accordion-body">
-                <p>It is best to hire an architect as soon as you are ready to begin designing your construction project. The earlier the better. Architects can provide rough cost estimates and preliminary design ideas at the start of the process.</p>
-              </div>
-            </div>
-          </div>
-
-          <div class="accordion-item">
-            <h3 class="accordion-header">
-              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseEleven" aria-expanded="false" aria-controls="collapseEleven">
-                <span class="faq-question-text">Do I need an architect for a renovation or addition?</span>
-                <div class="plus-icon" aria-hidden="true"><i class="fa-solid fa-plus"></i></div>
-              </button>
-            </h3>
-            <div id="collapseEleven" class="accordion-collapse collapse">
-              <div class="accordion-body">
-                <p>For renovations or additions that affect structure, layout, or building systems, an architect is highly recommended and often required for permitting. An architect helps ensure the design complies with zoning and building codes, coordinates engineering requirements, and resolves design challenges before construction begins. Even for smaller projects, involving an architect early can help avoid costly mistakes and improve the overall quality and functionality of the finished space.</p>
-              </div>
-            </div> 
-          </div>
-
-          <div class="accordion-item">
-            <h3 class="accordion-header">
               <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseTwelve" aria-expanded="false" aria-controls="collapseTwelve">
                 <span class="faq-question-text">Can you help with permits and zoning approvals?</span>
                 <div class="plus-icon" aria-hidden="true"><i class="fa-solid fa-plus"></i></div>
@@ -226,10 +179,49 @@ body_classes: page-faq
             </div>
           </div>
         </div>
+
+        <h2 class="faq-category">Consultants and contractors</h2>
+        <div class="accordion">
+          <div class="accordion-item">
+            <h3 class="accordion-header">
+              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseFour" aria-expanded="false" aria-controls="collapseFour">
+                <span class="faq-question-text">Will we need any other professionals for our project?</span>
+                <div class="plus-icon" aria-hidden="true"><i class="fa-solid fa-plus"></i></div>
+              </button>
+            </h3>
+            <div id="collapseFour" class="accordion-collapse collapse">
+              <div class="accordion-body">
+                <p>Yes. Most projects will require collaboration with additional consultants:</p>
+                <ul>
+                  <li>-<strong>Licensed Land Surveyor:</strong> To provide accurate site measurements, topography, and property boundaries.</li>
+                  <li>-<strong>Structural Engineer:</strong> To ensure the building's stability and integrity.</li>
+                  <li>-<strong>MEP/Specialist Engineers:</strong> Civil, mechanical, electrical, or acoustical experts as needed.</li>
+                </ul>
+                <p></p>
+                <p>We can assist with assembling the right team and coordinating them throughout the project. These consultants will either be billed directly to the owner or handled as a reimbursable expense.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="accordion-item">
+            <h3 class="accordion-header">
+              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseSeven" aria-expanded="false" aria-controls="collapseSeven">
+                <span class="faq-question-text">Do you have contractors you work with, or can we use our own?</span>
+                <div class="plus-icon" aria-hidden="true"><i class="fa-solid fa-plus"></i></div>
+              </button>
+            </h3>
+            <div id="collapseSeven" class="accordion-collapse collapse">
+              <div class="accordion-body">
+                <p>We can suggest contractors we have worked with previously, but clients are also welcome to bring their own contractors. If a project is in a new location, we can help source recommendations through professional networks. The most important factors in choosing a contractor are trust, experience, and clear communication.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <br>
+        <h4>Have a question you can’t find an answer to? We’re here to help, <a href="{{ '/contact/' | relative_url }}">Contact us</a>!</h4>
+        <br>
       </div>
-      <br>
-      <h4>Have a question you can’t find an answer to? We’re here to help, <a href="{{ '/contact/' | relative_url }}">Contact us</a>!</h4>
-      <br>
     </div>
   </div>
 </div>

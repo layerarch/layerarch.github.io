@@ -1,12 +1,16 @@
 ---
 layout: default
-body_classes: page-service
+body_classes: page-service page-services
 ---
+
+{% assign services = site.services | sort: 'weight' %}
+{% assign types = services | where: 'group', 'type' %}
+{% assign specialties = services | where: 'group', 'specialty' %}
 
 <div class="section">
   <div class="container">
     <div class="row">
-      <div class="col-12">
+      <div class="col-12 col-lg-10">
         {% include framework/heading.html
           title=page.title
           description=page.description
@@ -16,46 +20,83 @@ body_classes: page-service
   </div>
 </div>
 
-{% assign cards = site.services | sort: 'weight' | reverse %}
-{% assign limit = page.services.limit | default: 999 %}
-{% assign sort_by = page.services.sort | default: 'date' %}
-{% assign columns =  page.services.columns | default: 3 %}
-{% capture columns %}col-lg-{{ 12 | divided_by:columns }}{% endcapture %}
-{% if sort_by == 'weight' %}
-  {% assign cards = site.services | sort: 'weight' %}
-{% endif %}
-
-{% if cards.size > 0 %}
 <div class="section pt-0">
-  <div class="container card-grid-container">
+  <div class="container">
     <div class="row">
-
-      {% include framework/grid-header.html 
-        heading=page.services.heading 
-        sub_heading=page.services.sub_heading 
-      %}
-     
-      {% for card in cards limit: limit %}
-      <div
-        class="col-12 col-md-6 {{ columns }} mb-gutter mt-0 {% if forloop.last %}mb-12{% endif %}">
+      {% include framework/grid-header.html heading=page.types.heading %}
+      {% for card in types %}
+      <div class="col-12 col-md-6 col-lg-4 mb-gutter">
         {% include theme/cards/card-service.html
           title=card.title
-          icon=card.icon
           thumbnail=card.thumbnail
           description=card.description
           url=card.url
+          heading_level="h3"
         %}
       </div>
       {% endfor %}
-
-      {% include framework/grid-footer.html 
-        view_more_button_text=page.services.view_more_button_text
-        view_more_button_link=page.services.view_more_button_link
-        align="right"
-        icon="fa-arrow-right"
-      %}
-
     </div>
   </div>
 </div>
-{% endif %}
+
+<div class="section section-base-bg-2 service-band">
+  <div class="container">
+    <div class="row">
+      {% include framework/grid-header.html
+        heading=page.levels.heading
+        sub_heading=page.levels.sub_heading
+      %}
+      {% for level in page.levels.items %}
+      <div class="col-12 col-md-6 col-lg-3 mb-gutter">
+        <div class="service-level">
+          <h3><a href="{{ level.url | relative_url }}">{{ level.title }}</a></h3>
+          <p>{{ level.description }}</p>
+          <ul>
+            {% for item in level.includes %}<li>{{ item }}</li>{% endfor %}
+          </ul>
+        </div>
+      </div>
+      {% endfor %}
+      <div class="col-12">
+        {% if page.levels.note %}<p>{{ page.levels.note }}</p>{% endif %}
+        <a class="service-link" href="{{ page.levels.link_url | relative_url }}">{{ page.levels.link_text }}</a>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="section service-band">
+  <div class="container">
+    <div class="row">
+      {% include framework/grid-header.html heading=page.process.heading %}
+      <div class="col-12">
+        <ol class="service-steps">
+          {% for step in page.process.steps %}
+          <li>
+            <h3>{{ step.title }}</h3>
+            <p>{{ step.text }}</p>
+          </li>
+          {% endfor %}
+        </ol>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="section pt-0">
+  <div class="container">
+    <div class="row">
+      {% include framework/grid-header.html heading=page.specialties.heading %}
+      {% for card in specialties %}
+      <div class="col-12 col-md-6 mb-gutter">
+        <div class="service-specialty">
+          <h3><a href="{{ card.url | relative_url }}">{{ card.title }}</a></h3>
+          <p>{{ card.description }}</p>
+        </div>
+      </div>
+      {% endfor %}
+    </div>
+  </div>
+</div>
+
+{% include service-contact.html %}

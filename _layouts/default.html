@@ -44,7 +44,7 @@
         "postalCode": "{{ site.data.contact.address | split: 'ON' | last | strip }}",
         "addressCountry": "CA"
       },
-      "areaServed": "Toronto, ON",
+      "areaServed": "Ontario, Canada",
       "sameAs": [{% assign profiles = site.data.social | where_exp: "s", "s.url contains 'http'" %}{% for s in profiles %}"{{ s.url }}"{% unless forloop.last %}, {% endunless %}{% endfor %}]
     }
     </script>

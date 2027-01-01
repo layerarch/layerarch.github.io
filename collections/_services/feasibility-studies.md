@@ -6,7 +6,8 @@ subtitle: Feasibility Studies
 description: Strategic evaluations to determine the viability and potential success of your architectural projects.
 permalink: /services/feasibility-studies/
 icon: fas fa-building-user
-weight: 3
+weight: 11
+group: level
 ---
 
 ## Strategic evaluations to determine the viability and potential success of your architectural projects.

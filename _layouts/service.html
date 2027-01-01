@@ -5,14 +5,57 @@ body_classes: page-service
 
 <div class="section">
   <div class="container">
-    <div class="row">
-      <div class="col-12">
+    <div class="row justify-content-center">
+      <div class="col-12 col-lg-8">
         {% include framework/heading.html
           title=page.title
           description=page.description
         %}
         <div class="content">{{ content }}</div>
+        {% if page.guide %}
+        <p class="service-guide">Related guide: <a class="service-link" href="{{ page.guide.url | relative_url }}">{{ page.guide.text }}</a></p>
+        {% endif %}
       </div>
     </div>
   </div>
 </div>
+
+{% if page.projects %}
+<div class="section">
+  <div class="container">
+    <div class="row">
+      {% include framework/grid-header.html heading="Related projects" %}
+      {% for id in page.projects %}
+        {% assign project_url = '/projects/' | append: id | append: '/' %}
+        {% assign card = site.projects | where: 'url', project_url | first %}
+        {% if card %}
+        <div class="col-12 col-md-6 col-lg-4 mb-gutter">
+          {% include theme/cards/card-project.html
+            title=card.title
+            thumbnail=card.thumbnail
+            url=card.url
+            program=card.program
+            type=card.type
+            heading_level="h3"
+          %}
+        </div>
+        {% endif %}
+      {% endfor %}
+    </div>
+  </div>
+</div>
+{% endif %}
+
+{% include service-contact.html %}
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Service",
+  "name": {{ page.title | jsonify }},
+  "description": {{ page.meta_description | default: page.description | jsonify }},
+  "url": {{ page.url | absolute_url | jsonify }},
+  "provider": { "@id": "{{ site.url }}/#organization" },
+  "areaServed": "Ontario, Canada"
+}
+</script>

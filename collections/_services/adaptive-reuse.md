@@ -6,7 +6,8 @@ subtitle: Adaptive Re-use
 description: Creative transformation of existing structures to meet new purposes, while respecting their historic and architectural significance.
 permalink: /services/adaptive-reuse/
 icon: fas fa-building-columns
-weight: 6
+weight: 21
+group: specialty
 ---
 
 ## Creative transformation of existing structures to meet new purposes, while respecting their historic and architectural significance.

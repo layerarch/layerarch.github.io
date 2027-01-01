@@ -1,3 +1,4 @@
+{% assign heading_level = include.heading_level | default: "h2" %}
 {% assign title = include.title %}
 {% assign description = include.description %}
 {% assign thumbnail = include.thumbnail %}
@@ -24,9 +25,9 @@
     </div>
     {% endif %}
     <div class="card-title">
-      <h2>
+      <{{ heading_level }}>
         <a href="{{ url | relative_url }}">{{ title }}</a>
-      </h2>
+      </{{ heading_level }}>
     </div>
     {% if description %}
       <div class="card-description">

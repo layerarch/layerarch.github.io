@@ -6,7 +6,8 @@ subtitle: Building Condition Assessment
 description: Detailed evaluations of buildings to identify issues, assess structural integrity, and recommend necessary improvements.
 permalink: /services/condition-assessment/
 icon: fas fa-helmet-safety
-weight: 9
+weight: 23
+group: specialty
 ---
 
 ## Detailed evaluations of buildings to identify issues, assess structural integrity, and recommend necessary improvements.

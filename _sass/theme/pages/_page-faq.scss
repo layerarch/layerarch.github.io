@@ -1,6 +1,14 @@
 
 /* FAQ page: remove default button visuals and add full-width top divider */
 .page-faq {
+	.faq-category {
+		margin: 2.5rem 0 1rem;
+
+		&:first-of-type {
+			margin-top: 0;
+		}
+	}
+
 	.accordion {
 		width: 100%;
 		border-bottom:  1px solid currentColor;
